@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-11-29T12:34+00:00",
+  "trained_at": "2026-11-29T12:40+00:00",
   "demo_data": false,
   "coins": 645,
   "coin_days": 461294,
@@ -139,13 +139,6 @@
   },
   "buy_and_hold_avg_7d_return_test": -1.07,
   "history": [
-    {
-      "date": "2026-11-27 10:33",
-      "auc": 0.5565,
-      "winner": "champion",
-      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
-      "coin_days": 460664
-    },
     {
       "date": "2026-11-27 10:48",
       "auc": 0.5565,
@@ -1538,6 +1531,13 @@
       "winner": "champion",
       "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
       "coin_days": 461294
+    },
+    {
+      "date": "2026-11-29 12:40",
+      "auc": 0.5562,
+      "winner": "champion",
+      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
+      "coin_days": 461294
     }
   ],
   "leaderboard": [
@@ -1586,6 +1586,20 @@
     {
       "config": {
         "kind": "ens",
+        "C": 0.1902,
+        "learning_rate": 0.0582,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 2000,
+        "l2": 1.473,
+        "max_iter": 500,
+        "max_features": 0.5,
+        "features": "with_ranks"
+      },
+      "val_auc": 0.5478
+    },
+    {
+      "config": {
+        "kind": "ens",
         "learning_rate": 0.05,
         "max_leaf_nodes": 15,
         "min_samples_leaf": 1000,
@@ -1596,20 +1610,6 @@
         "features": "with_ranks"
       },
       "val_auc": 0.547
-    },
-    {
-      "config": {
-        "kind": "ens",
-        "C": 0.7553,
-        "learning_rate": 0.0342,
-        "max_leaf_nodes": 7,
-        "min_samples_leaf": 500,
-        "l2": 2.876,
-        "max_iter": 200,
-        "max_features": 1.0,
-        "features": "all"
-      },
-      "val_auc": 0.5459
     },
     {
       "config": {
@@ -1627,45 +1627,45 @@
     },
     {
       "config": {
-        "kind": "ens",
-        "C": 0.7532,
-        "learning_rate": 0.0632,
-        "max_leaf_nodes": 24,
+        "kind": "hgb",
+        "C": 0.2596,
+        "learning_rate": 0.0337,
+        "max_leaf_nodes": 48,
         "min_samples_leaf": 200,
-        "l2": 4.641,
+        "l2": 4.342,
         "max_iter": 100,
         "max_features": 1.0,
-        "features": "ranks_only"
+        "features": "no_strategy_signals"
       },
-      "val_auc": 0.5435
+      "val_auc": 0.5375
     },
     {
       "config": {
         "kind": "hgb",
-        "C": 0.367,
-        "learning_rate": 0.0326,
-        "max_leaf_nodes": 31,
-        "min_samples_leaf": 200,
-        "l2": 0.105,
+        "C": 0.3959,
+        "learning_rate": 0.1047,
+        "max_leaf_nodes": 24,
+        "min_samples_leaf": 2000,
+        "l2": 5.843,
+        "max_iter": 500,
+        "max_features": 1.0,
+        "features": "with_ranks"
+      },
+      "val_auc": 0.5358
+    },
+    {
+      "config": {
+        "kind": "hgb",
+        "C": 0.4225,
+        "learning_rate": 0.0372,
+        "max_leaf_nodes": 24,
+        "min_samples_leaf": 500,
+        "l2": 8.454,
         "max_iter": 300,
         "max_features": 0.5,
-        "features": "all"
-      },
-      "val_auc": 0.5416
-    },
-    {
-      "config": {
-        "kind": "hgb",
-        "C": 0.0547,
-        "learning_rate": 0.0758,
-        "max_leaf_nodes": 7,
-        "min_samples_leaf": 500,
-        "l2": 1.953,
-        "max_iter": 300,
-        "max_features": 1.0,
         "features": "ranks_only"
       },
-      "val_auc": 0.541
+      "val_auc": 0.5346
     }
   ],
   "call_review": {
@@ -1677,7 +1677,7 @@
         "calls": 3,
         "right": 2,
         "right_pct": 66.7,
-        "avg_7d_return_pct": 1.97,
+        "avg_7d_return_pct": 2.16,
         "btc_same_weeks_pct": -4.11,
         "beat_btc": 3,
         "beat_btc_of": 3
@@ -1686,7 +1686,7 @@
         "calls": 6,
         "right": 4,
         "right_pct": 66.7,
-        "avg_7d_return_pct": 0.47,
+        "avg_7d_return_pct": 0.46,
         "btc_same_weeks_pct": -4.11,
         "beat_btc": 1,
         "beat_btc_of": 6
