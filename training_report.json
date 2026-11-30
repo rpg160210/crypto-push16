@@ -1,8 +1,8 @@
 {
-  "trained_at": "2026-11-30T02:51+00:00",
+  "trained_at": "2026-11-30T03:07+00:00",
   "demo_data": false,
   "coins": 645,
-  "coin_days": 461378,
+  "coin_days": 461505,
   "data_source": "binance",
   "inputs": [
     "rk_ret_1d",
@@ -43,109 +43,102 @@
   "exam": {
     "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
     "winner": "champion",
-    "champion_auc": 0.5564,
-    "challenger_auc": 0.5578,
+    "champion_auc": 0.5561,
+    "challenger_auc": 0.5572,
     "test_period": "2026-05-27 to 2026-11-23",
-    "test_rows": 76192,
-    "accuracy": 53.8,
+    "test_rows": 76451,
+    "accuracy": 53.9,
     "accuracy_if_you_always_guessed_the_majority": 50.1,
-    "auc": 0.5564,
+    "auc": 0.5561,
     "confidence_check": [
       {
         "model_said": "its worst 10% of picks",
-        "times": 7620,
-        "actually_beat_average": 39.9,
-        "avg_7d_return": -2.43
+        "times": 7645,
+        "actually_beat_average": 40.1,
+        "avg_7d_return": -2.34
       },
       {
         "model_said": "next 20%",
-        "times": 15238,
-        "actually_beat_average": 46.8,
-        "avg_7d_return": -1.21
+        "times": 15290,
+        "actually_beat_average": 46.9,
+        "avg_7d_return": -1.19
       },
       {
         "model_said": "middle 40%",
-        "times": 30476,
+        "times": 30580,
         "actually_beat_average": 49.3,
-        "avg_7d_return": -0.93
+        "avg_7d_return": -0.97
       },
       {
         "model_said": "next 20%",
-        "times": 15238,
-        "actually_beat_average": 55.5,
-        "avg_7d_return": -0.47
+        "times": 15290,
+        "actually_beat_average": 55.6,
+        "avg_7d_return": -0.45
       },
       {
         "model_said": "its best 10% of picks",
-        "times": 7620,
-        "actually_beat_average": 57.5,
-        "avg_7d_return": -0.86
+        "times": 7646,
+        "actually_beat_average": 57.4,
+        "avg_7d_return": -0.85
       }
     ],
     "model_trusted": true
   },
   "strategy_backtest_test_period": {
     "trend_following": {
-      "signals": 76192,
+      "signals": 76451,
       "win_rate": 55.2,
       "avg_return_per_signal": 1.05,
       "median_return_per_signal": 1.21
     },
     "momentum": {
-      "signals": 52395,
+      "signals": 52608,
       "win_rate": 56.6,
-      "avg_return_per_signal": 1.6,
+      "avg_return_per_signal": 1.59,
       "median_return_per_signal": 1.61
     },
     "rsi_reversion": {
-      "signals": 9667,
-      "win_rate": 47.5,
+      "signals": 9745,
+      "win_rate": 47.4,
       "avg_return_per_signal": -1.06,
       "median_return_per_signal": -0.63
     },
     "macd": {
-      "signals": 76192,
+      "signals": 76451,
       "win_rate": 52.3,
-      "avg_return_per_signal": 0.92,
-      "median_return_per_signal": 0.56
+      "avg_return_per_signal": 0.91,
+      "median_return_per_signal": 0.55
     },
     "bollinger_reversion": {
-      "signals": 8439,
+      "signals": 8441,
       "win_rate": 48.6,
-      "avg_return_per_signal": -0.95,
+      "avg_return_per_signal": -0.96,
       "median_return_per_signal": -0.4
     },
     "turtle_breakout": {
-      "signals": 19779,
+      "signals": 19808,
       "win_rate": 57.5,
       "avg_return_per_signal": 1.71,
       "median_return_per_signal": 1.91
     },
     "volume_breakout": {
-      "signals": 8397,
+      "signals": 8414,
       "win_rate": 44.4,
       "avg_return_per_signal": 0.01,
-      "median_return_per_signal": -1.49
+      "median_return_per_signal": -1.48
     }
   },
   "strategy_weights": {
     "trend_following": 0.197,
-    "momentum": 0.307,
+    "momentum": 0.306,
     "rsi_reversion": 0.0,
-    "macd": 0.163,
+    "macd": 0.162,
     "bollinger_reversion": 0.0,
-    "turtle_breakout": 0.333,
+    "turtle_breakout": 0.335,
     "volume_breakout": 0.0
   },
   "buy_and_hold_avg_7d_return_test": -1.04,
   "history": [
-    {
-      "date": "2026-11-28 01:03",
-      "auc": 0.5563,
-      "winner": "champion",
-      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
-      "coin_days": 460876
-    },
     {
       "date": "2026-11-28 01:18",
       "auc": 0.5563,
@@ -1538,23 +1531,16 @@
       "winner": "champion",
       "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
       "coin_days": 461378
+    },
+    {
+      "date": "2026-11-30 03:07",
+      "auc": 0.5561,
+      "winner": "champion",
+      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
+      "coin_days": 461505
     }
   ],
   "leaderboard": [
-    {
-      "config": {
-        "kind": "hgb",
-        "C": 0.0135,
-        "learning_rate": 0.0285,
-        "max_leaf_nodes": 7,
-        "min_samples_leaf": 2000,
-        "l2": 2.174,
-        "max_iter": 200,
-        "max_features": 1.0,
-        "features": "with_ranks"
-      },
-      "val_auc": 0.5531
-    },
     {
       "config": {
         "kind": "hgb",
@@ -1567,7 +1553,21 @@
         "max_features": 0.7,
         "features": "ranks_only"
       },
-      "val_auc": 0.5524
+      "val_auc": 0.5537
+    },
+    {
+      "config": {
+        "kind": "hgb",
+        "C": 0.0135,
+        "learning_rate": 0.0285,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 2000,
+        "l2": 2.174,
+        "max_iter": 200,
+        "max_features": 1.0,
+        "features": "with_ranks"
+      },
+      "val_auc": 0.5519
     },
     {
       "config": {
@@ -1581,13 +1581,19 @@
         "max_features": 0.7,
         "features": "with_ranks"
       },
-      "val_auc": 0.5516
+      "val_auc": 0.5519
     },
     {
       "config": {
-        "kind": "logreg",
-        "C": 0.6197,
-        "features": "price_volume_only"
+        "kind": "ens",
+        "C": 0.013,
+        "learning_rate": 0.0609,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 2000,
+        "l2": 8.167,
+        "max_iter": 200,
+        "max_features": 0.7,
+        "features": "ranks_only"
       },
       "val_auc": 0.551
     },
@@ -1603,7 +1609,21 @@
         "C": 0.05,
         "features": "with_ranks"
       },
-      "val_auc": 0.5472
+      "val_auc": 0.5481
+    },
+    {
+      "config": {
+        "kind": "hgb",
+        "C": 0.992,
+        "learning_rate": 0.0407,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 100,
+        "l2": 2.628,
+        "max_iter": 200,
+        "max_features": 0.5,
+        "features": "no_strategy_signals"
+      },
+      "val_auc": 0.5466
     },
     {
       "config": {
@@ -1617,43 +1637,29 @@
         "C": 0.05,
         "features": "ranks_only"
       },
-      "val_auc": 0.5442
+      "val_auc": 0.5465
     },
     {
       "config": {
-        "kind": "ens",
-        "C": 0.008,
-        "learning_rate": 0.0182,
-        "max_leaf_nodes": 7,
-        "min_samples_leaf": 200,
-        "l2": 0.206,
-        "max_iter": 200,
-        "max_features": 0.7,
+        "kind": "logreg",
+        "C": 1.418,
         "features": "no_market_mood"
       },
       "val_auc": 0.5441
     },
     {
       "config": {
-        "kind": "logreg",
-        "C": 0.1538,
-        "features": "no_strategy_signals"
-      },
-      "val_auc": 0.5437
-    },
-    {
-      "config": {
         "kind": "hgb",
-        "C": 0.3463,
-        "learning_rate": 0.0207,
-        "max_leaf_nodes": 24,
-        "min_samples_leaf": 1000,
-        "l2": 0.17,
+        "C": 0.0215,
+        "learning_rate": 0.0449,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 500,
+        "l2": 7.964,
         "max_iter": 500,
         "max_features": 0.7,
-        "features": "ranks_only"
+        "features": "no_market_mood"
       },
-      "val_auc": 0.5342
+      "val_auc": 0.5356
     }
   ],
   "call_review": {
@@ -1665,8 +1671,8 @@
         "calls": 7,
         "right": 3,
         "right_pct": 42.9,
-        "avg_7d_return_pct": -6.2,
-        "btc_same_weeks_pct": -1.93,
+        "avg_7d_return_pct": -6.31,
+        "btc_same_weeks_pct": -1.95,
         "beat_btc": 4,
         "beat_btc_of": 7
       },
@@ -1719,8 +1725,8 @@
         "calls": 7,
         "right": 7,
         "right_pct": 100.0,
-        "avg_7d_return_pct": -2.87,
-        "btc_same_weeks_pct": -3.32,
+        "avg_7d_return_pct": -2.83,
+        "btc_same_weeks_pct": -3.35,
         "beat_btc": 4,
         "beat_btc_of": 7
       }
@@ -1728,6 +1734,6 @@
   },
   "market_filter": {
     "enabled": true,
-    "why": "typical 7d result of buy signals: BTC downtrend -2.14% vs uptrend -0.91%"
+    "why": "typical 7d result of buy signals: BTC downtrend -2.12% vs uptrend -0.91%"
   }
 }
