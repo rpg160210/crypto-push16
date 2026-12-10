@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-10T00:50+00:00",
+  "trained_at": "2026-12-10T01:05+00:00",
   "demo_data": false,
   "coins": 656,
   "coin_days": 464179,
@@ -139,13 +139,6 @@
   },
   "buy_and_hold_avg_7d_return_test": -0.98,
   "history": [
-    {
-      "date": "2026-12-07 23:05",
-      "auc": 0.5552,
-      "winner": "champion",
-      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
-      "coin_days": 463670
-    },
     {
       "date": "2026-12-07 23:19",
       "auc": 0.5552,
@@ -1538,6 +1531,13 @@
       "winner": "champion",
       "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
       "coin_days": 464179
+    },
+    {
+      "date": "2026-12-10 01:05",
+      "auc": 0.5551,
+      "winner": "champion",
+      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
+      "coin_days": 464179
     }
   ],
   "leaderboard": [
@@ -1599,20 +1599,6 @@
     },
     {
       "config": {
-        "kind": "hgb",
-        "C": 0.9827,
-        "learning_rate": 0.0422,
-        "max_leaf_nodes": 15,
-        "min_samples_leaf": 200,
-        "l2": 3.511,
-        "max_iter": 100,
-        "max_features": 0.5,
-        "features": "all"
-      },
-      "val_auc": 0.549
-    },
-    {
-      "config": {
         "kind": "ens",
         "learning_rate": 0.05,
         "max_leaf_nodes": 15,
@@ -1627,51 +1613,53 @@
     },
     {
       "config": {
-        "kind": "ens",
-        "C": 0.0041,
-        "learning_rate": 0.0797,
-        "max_leaf_nodes": 48,
-        "min_samples_leaf": 500,
-        "l2": 0.243,
-        "max_iter": 500,
-        "max_features": 1.0,
-        "features": "ranks_only"
+        "kind": "hgb",
+        "C": 0.091,
+        "learning_rate": 0.0289,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 2000,
+        "l2": 0.115,
+        "max_iter": 100,
+        "max_features": 0.5,
+        "features": "all"
       },
-      "val_auc": 0.5406
+      "val_auc": 0.5469
     },
     {
       "config": {
-        "kind": "ens",
-        "C": 0.0114,
-        "learning_rate": 0.065,
-        "max_leaf_nodes": 15,
-        "min_samples_leaf": 500,
-        "l2": 0.64,
+        "kind": "hgb",
+        "C": 0.0061,
+        "learning_rate": 0.0742,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 2000,
+        "l2": 0.251,
         "max_iter": 200,
         "max_features": 0.5,
-        "features": "no_market_mood"
+        "features": "all"
       },
-      "val_auc": 0.5403
+      "val_auc": 0.5448
     },
     {
       "config": {
-        "kind": "ens",
-        "C": 0.2041,
-        "learning_rate": 0.1474,
-        "max_leaf_nodes": 7,
-        "min_samples_leaf": 100,
-        "l2": 8.155,
-        "max_iter": 500,
-        "max_features": 1.0,
-        "features": "no_market_mood"
+        "kind": "logreg",
+        "C": 0.0097,
+        "features": "price_volume_only"
       },
-      "val_auc": 0.5388
+      "val_auc": 0.5437
+    },
+    {
+      "config": {
+        "kind": "logreg",
+        "C": 0.0142,
+        "features": "price_volume_only"
+      },
+      "val_auc": 0.5437
     }
   ],
   "call_review": {
     "reviewed": 1165,
     "waiting_for_7_days": 947,
-    "overall_right_pct": 68.3,
+    "overall_right_pct": 68.2,
     "by_call": {
       "analyze:PRACTICE BUY": {
         "calls": 48,
@@ -1686,7 +1674,7 @@
         "calls": 261,
         "right": 169,
         "right_pct": 64.8,
-        "avg_7d_return_pct": -3.17,
+        "avg_7d_return_pct": -3.16,
         "btc_same_weeks_pct": -17.34,
         "beat_btc": 68,
         "beat_btc_of": 261
@@ -1702,10 +1690,10 @@
       },
       "analyze:STRONG SELL": {
         "calls": 754,
-        "right": 540,
-        "right_pct": 71.6,
-        "avg_7d_return_pct": -3.65,
-        "btc_same_weeks_pct": -13.57,
+        "right": 539,
+        "right_pct": 71.5,
+        "avg_7d_return_pct": -3.66,
+        "btc_same_weeks_pct": -13.59,
         "beat_btc": 220,
         "beat_btc_of": 754
       },
