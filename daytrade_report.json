@@ -1,25 +1,25 @@
 {
-  "trained_at": "2026-12-10 17:06",
+  "trained_at": "2026-12-11 18:27",
   "demo_data": false,
-  "coins": 149,
-  "simulated_trades": 429393,
-  "own_paper_trades_used": 88,
+  "coins": 147,
+  "simulated_trades": 423696,
+  "own_paper_trades_used": 91,
   "hold_hours": 12,
   "cost_per_trade_pct": 0.25,
   "exam": {
-    "auc": 0.5499,
+    "auc": 0.5314,
     "winner": "champion",
     "model": "trees lr=0.0404 leaves=31 min_leaf=2000 l2=7.84 iters=500 feat=0.7 [with_ranks]",
     "signals": {
-      "threshold": 0.6084,
-      "trades": 438,
-      "win_rate": 53.9,
-      "avg_net_pct": 0.419
+      "threshold": 0.4793,
+      "trades": 155,
+      "win_rate": 54.8,
+      "avg_net_pct": 0.16
     },
-    "take_every_trade_avg_net_pct": -0.416,
+    "take_every_trade_avg_net_pct": -0.442,
     "market_filter": {
-      "enabled": false,
-      "why": "trading only in BTC uptrends didn't find an edge either"
+      "enabled": true,
+      "why": "exam trades in BTC uptrends only: +0.160%/trade vs all: +nan%"
     }
   },
   "own_trades_last_30d": {
@@ -271,6 +271,14 @@
       "edge": true,
       "avg_net_pct": 0.419,
       "journal_trades": 88
+    },
+    {
+      "date": "2026-12-11 18:27",
+      "auc": 0.5314,
+      "winner": "champion",
+      "edge": true,
+      "avg_net_pct": 0.16,
+      "journal_trades": 91
     }
   ],
   "leaderboard": [
@@ -286,21 +294,7 @@
         "max_features": 0.7,
         "features": "with_ranks"
       },
-      "val_auc": 0.537
-    },
-    {
-      "config": {
-        "kind": "ens",
-        "C": 0.0082,
-        "learning_rate": 0.1033,
-        "max_leaf_nodes": 48,
-        "min_samples_leaf": 100,
-        "l2": 3.157,
-        "max_iter": 200,
-        "max_features": 1.0,
-        "features": "all"
-      },
-      "val_auc": 0.5315
+      "val_auc": 0.5522
     },
     {
       "config": {
@@ -314,35 +308,65 @@
         "max_features": 1.0,
         "features": "no_strategy_signals"
       },
-      "val_auc": 0.5276
-    },
-    {
-      "config": {
-        "kind": "hgb",
-        "C": 0.0033,
-        "learning_rate": 0.085,
-        "max_leaf_nodes": 24,
-        "min_samples_leaf": 500,
-        "l2": 6.808,
-        "max_iter": 200,
-        "max_features": 1.0,
-        "features": "all"
-      },
-      "val_auc": 0.5231
+      "val_auc": 0.5426
     },
     {
       "config": {
         "kind": "ens",
-        "C": 0.0509,
-        "learning_rate": 0.0174,
-        "max_leaf_nodes": 7,
+        "C": 0.008,
+        "learning_rate": 0.0203,
+        "max_leaf_nodes": 48,
+        "min_samples_leaf": 200,
+        "l2": 2.186,
+        "max_iter": 500,
+        "max_features": 0.7,
+        "features": "all"
+      },
+      "val_auc": 0.5364
+    },
+    {
+      "config": {
+        "kind": "ens",
+        "C": 0.0082,
+        "learning_rate": 0.1033,
+        "max_leaf_nodes": 48,
         "min_samples_leaf": 100,
-        "l2": 0.213,
-        "max_iter": 100,
-        "max_features": 0.5,
+        "l2": 3.157,
+        "max_iter": 200,
+        "max_features": 1.0,
+        "features": "all"
+      },
+      "val_auc": 0.532
+    },
+    {
+      "config": {
+        "kind": "logreg",
+        "C": 0.4808,
         "features": "no_market_mood"
       },
-      "val_auc": 0.5139
+      "val_auc": 0.5189
+    },
+    {
+      "config": {
+        "kind": "logreg",
+        "C": 0.0069,
+        "features": "all"
+      },
+      "val_auc": 0.5151
+    },
+    {
+      "config": {
+        "kind": "ens",
+        "C": 0.0528,
+        "learning_rate": 0.0342,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 100,
+        "l2": 0.488,
+        "max_iter": 100,
+        "max_features": 0.5,
+        "features": "with_ranks"
+      },
+      "val_auc": 0.5129
     }
   ]
 }
