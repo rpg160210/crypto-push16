@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-16T11:49+00:00",
+  "trained_at": "2026-12-16T12:05+00:00",
   "demo_data": false,
   "coins": 656,
   "coin_days": 465722,
@@ -139,13 +139,6 @@
   },
   "buy_and_hold_avg_7d_return_test": -1.15,
   "history": [
-    {
-      "date": "2026-12-14 10:05",
-      "auc": 0.556,
-      "winner": "champion",
-      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
-      "coin_days": 465282
-    },
     {
       "date": "2026-12-14 10:21",
       "auc": 0.556,
@@ -1538,6 +1531,13 @@
       "winner": "champion",
       "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
       "coin_days": 465722
+    },
+    {
+      "date": "2026-12-16 12:05",
+      "auc": 0.5566,
+      "winner": "champion",
+      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
+      "coin_days": 465722
     }
   ],
   "leaderboard": [
@@ -1599,17 +1599,17 @@
     },
     {
       "config": {
-        "kind": "ens",
-        "C": 0.6921,
-        "learning_rate": 0.0479,
-        "max_leaf_nodes": 48,
-        "min_samples_leaf": 200,
-        "l2": 0.141,
-        "max_iter": 100,
-        "max_features": 1.0,
-        "features": "with_ranks"
+        "kind": "hgb",
+        "C": 0.2473,
+        "learning_rate": 0.0385,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 1000,
+        "l2": 6.279,
+        "max_iter": 300,
+        "max_features": 0.5,
+        "features": "ranks_only"
       },
-      "val_auc": 0.5478
+      "val_auc": 0.548
     },
     {
       "config": {
@@ -1627,45 +1627,51 @@
     },
     {
       "config": {
-        "kind": "logreg",
-        "C": 0.039,
-        "features": "price_volume_only"
+        "kind": "hgb",
+        "C": 0.0055,
+        "learning_rate": 0.0996,
+        "max_leaf_nodes": 48,
+        "min_samples_leaf": 200,
+        "l2": 5.958,
+        "max_iter": 500,
+        "max_features": 0.7,
+        "features": "ranks_only"
       },
-      "val_auc": 0.5387
-    },
-    {
-      "config": {
-        "kind": "logreg",
-        "C": 0.0046,
-        "features": "all"
-      },
-      "val_auc": 0.5369
+      "val_auc": 0.5395
     },
     {
       "config": {
         "kind": "hgb",
-        "C": 0.2833,
-        "learning_rate": 0.1006,
-        "max_leaf_nodes": 31,
+        "C": 0.0257,
+        "learning_rate": 0.0656,
+        "max_leaf_nodes": 7,
         "min_samples_leaf": 1000,
-        "l2": 0.436,
-        "max_iter": 500,
-        "max_features": 1.0,
-        "features": "price_volume_only"
+        "l2": 0.116,
+        "max_iter": 300,
+        "max_features": 0.7,
+        "features": "no_market_mood"
       },
-      "val_auc": 0.5258
+      "val_auc": 0.5377
+    },
+    {
+      "config": {
+        "kind": "logreg",
+        "C": 0.9373,
+        "features": "all"
+      },
+      "val_auc": 0.5377
     }
   ],
   "call_review": {
-    "reviewed": 2021,
-    "waiting_for_7_days": 767,
+    "reviewed": 2023,
+    "waiting_for_7_days": 765,
     "overall_right_pct": 64.7,
     "by_call": {
       "analyze:PRACTICE BUY": {
         "calls": 73,
         "right": 23,
         "right_pct": 31.5,
-        "avg_7d_return_pct": -4.56,
+        "avg_7d_return_pct": -4.57,
         "btc_same_weeks_pct": -9.54,
         "beat_btc": 50,
         "beat_btc_of": 73
@@ -1675,7 +1681,7 @@
         "right": 307,
         "right_pct": 62.3,
         "avg_7d_return_pct": 0.73,
-        "btc_same_weeks_pct": -9.78,
+        "btc_same_weeks_pct": -9.77,
         "beat_btc": 179,
         "beat_btc_of": 493
       },
@@ -1698,22 +1704,22 @@
         "beat_btc_of": 1289
       },
       "hype:AVOID": {
-        "calls": 134,
-        "right": 89,
-        "right_pct": 66.4,
-        "avg_7d_return_pct": -5.5,
-        "btc_same_weeks_pct": -5.86,
+        "calls": 135,
+        "right": 90,
+        "right_pct": 66.7,
+        "avg_7d_return_pct": -5.49,
+        "btc_same_weeks_pct": -5.91,
         "beat_btc": 67,
-        "beat_btc_of": 134
+        "beat_btc_of": 135
       },
       "hype:DON'T CHASE": {
-        "calls": 22,
-        "right": 19,
-        "right_pct": 86.4,
-        "avg_7d_return_pct": -26.44,
-        "btc_same_weeks_pct": -6.26,
-        "beat_btc": 19,
-        "beat_btc_of": 22
+        "calls": 23,
+        "right": 20,
+        "right_pct": 87.0,
+        "avg_7d_return_pct": -27.03,
+        "btc_same_weeks_pct": -6.53,
+        "beat_btc": 20,
+        "beat_btc_of": 23
       },
       "hype:FADING - AVOID": {
         "calls": 9,
