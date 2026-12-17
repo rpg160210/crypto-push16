@@ -1,25 +1,25 @@
 {
-  "trained_at": "2026-12-16 13:40",
+  "trained_at": "2026-12-17 08:40",
   "demo_data": false,
   "coins": 148,
-  "simulated_trades": 427438,
-  "own_paper_trades_used": 87,
+  "simulated_trades": 428030,
+  "own_paper_trades_used": 88,
   "hold_hours": 12,
   "cost_per_trade_pct": 0.25,
   "exam": {
-    "auc": 0.5439,
+    "auc": 0.5391,
     "winner": "champion",
     "model": "trees lr=0.0404 leaves=31 min_leaf=2000 l2=7.84 iters=500 feat=0.7 [with_ranks]",
     "signals": {
-      "threshold": 0.6972,
-      "trades": 438,
-      "win_rate": 58.0,
-      "avg_net_pct": 0.71
+      "threshold": 0.4704,
+      "trades": 186,
+      "win_rate": 60.2,
+      "avg_net_pct": 0.429
     },
-    "take_every_trade_avg_net_pct": -0.383,
+    "take_every_trade_avg_net_pct": -0.396,
     "market_filter": {
-      "enabled": false,
-      "why": "trading only in BTC uptrends didn't find an edge either"
+      "enabled": true,
+      "why": "exam trades in BTC uptrends only: +0.429%/trade vs all: +nan%"
     }
   },
   "own_trades_last_30d": {
@@ -319,22 +319,44 @@
       "edge": true,
       "avg_net_pct": 0.71,
       "journal_trades": 87
+    },
+    {
+      "date": "2026-12-17 08:40",
+      "auc": 0.5391,
+      "winner": "champion",
+      "edge": true,
+      "avg_net_pct": 0.429,
+      "journal_trades": 88
     }
   ],
   "leaderboard": [
     {
       "config": {
         "kind": "ens",
-        "C": 0.0316,
-        "learning_rate": 0.0324,
-        "max_leaf_nodes": 31,
-        "min_samples_leaf": 500,
-        "l2": 6.999,
+        "C": 0.4983,
+        "learning_rate": 0.0296,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 100,
+        "l2": 1.281,
         "max_iter": 500,
         "max_features": 1.0,
+        "features": "with_ranks"
+      },
+      "val_auc": 0.5832
+    },
+    {
+      "config": {
+        "kind": "ens",
+        "C": 0.0055,
+        "learning_rate": 0.0749,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 500,
+        "l2": 0.258,
+        "max_iter": 100,
+        "max_features": 0.5,
         "features": "all"
       },
-      "val_auc": 0.5615
+      "val_auc": 0.5793
     },
     {
       "config": {
@@ -348,59 +370,43 @@
         "max_features": 0.7,
         "features": "all"
       },
-      "val_auc": 0.5608
+      "val_auc": 0.5683
     },
     {
       "config": {
         "kind": "ens",
-        "C": 0.4983,
-        "learning_rate": 0.0296,
-        "max_leaf_nodes": 7,
-        "min_samples_leaf": 100,
-        "l2": 1.281,
-        "max_iter": 500,
-        "max_features": 1.0,
-        "features": "with_ranks"
-      },
-      "val_auc": 0.5506
-    },
-    {
-      "config": {
-        "kind": "logreg",
-        "C": 1.2658,
-        "features": "with_ranks"
-      },
-      "val_auc": 0.539
-    },
-    {
-      "config": {
-        "kind": "logreg",
-        "C": 0.9715,
-        "features": "all"
-      },
-      "val_auc": 0.539
-    },
-    {
-      "config": {
-        "kind": "logreg",
-        "C": 0.4351,
-        "features": "all"
-      },
-      "val_auc": 0.539
-    },
-    {
-      "config": {
-        "kind": "hgb",
-        "C": 0.2452,
-        "learning_rate": 0.0944,
-        "max_leaf_nodes": 7,
-        "min_samples_leaf": 1000,
-        "l2": 6.844,
+        "C": 0.0084,
+        "learning_rate": 0.1545,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 500,
+        "l2": 4.029,
         "max_iter": 500,
         "max_features": 0.5,
+        "features": "with_ranks"
+      },
+      "val_auc": 0.5598
+    },
+    {
+      "config": {
+        "kind": "ens",
+        "C": 0.0316,
+        "learning_rate": 0.0324,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 500,
+        "l2": 6.999,
+        "max_iter": 500,
+        "max_features": 1.0,
+        "features": "all"
+      },
+      "val_auc": 0.5545
+    },
+    {
+      "config": {
+        "kind": "logreg",
+        "C": 1.5884,
         "features": "no_market_mood"
       },
-      "val_auc": 0.5248
+      "val_auc": 0.5404
     }
   ]
 }
