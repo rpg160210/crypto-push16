@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-17T03:50+00:00",
+  "trained_at": "2026-12-17T04:06+00:00",
   "demo_data": false,
   "coins": 656,
   "coin_days": 465725,
@@ -139,13 +139,6 @@
   },
   "buy_and_hold_avg_7d_return_test": -1.15,
   "history": [
-    {
-      "date": "2026-12-15 02:06",
-      "auc": 0.556,
-      "winner": "champion",
-      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
-      "coin_days": 465282
-    },
     {
       "date": "2026-12-15 02:21",
       "auc": 0.556,
@@ -1538,6 +1531,13 @@
       "winner": "champion",
       "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
       "coin_days": 465725
+    },
+    {
+      "date": "2026-12-17 04:06",
+      "auc": 0.5565,
+      "winner": "champion",
+      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
+      "coin_days": 465725
     }
   ],
   "leaderboard": [
@@ -1600,16 +1600,16 @@
     {
       "config": {
         "kind": "hgb",
-        "C": 0.5661,
-        "learning_rate": 0.0203,
+        "C": 0.0227,
+        "learning_rate": 0.0782,
         "max_leaf_nodes": 48,
-        "min_samples_leaf": 100,
-        "l2": 3.914,
-        "max_iter": 300,
-        "max_features": 0.5,
-        "features": "with_ranks"
+        "min_samples_leaf": 2000,
+        "l2": 0.171,
+        "max_iter": 100,
+        "max_features": 1.0,
+        "features": "ranks_only"
       },
-      "val_auc": 0.5486
+      "val_auc": 0.5481
     },
     {
       "config": {
@@ -1628,44 +1628,44 @@
     {
       "config": {
         "kind": "ens",
-        "C": 0.3327,
-        "learning_rate": 0.057,
-        "max_leaf_nodes": 7,
-        "min_samples_leaf": 2000,
-        "l2": 1.492,
-        "max_iter": 500,
-        "max_features": 1.0,
-        "features": "all"
-      },
-      "val_auc": 0.5417
-    },
-    {
-      "config": {
-        "kind": "ens",
-        "C": 0.0738,
-        "learning_rate": 0.0879,
-        "max_leaf_nodes": 15,
-        "min_samples_leaf": 100,
-        "l2": 4.093,
-        "max_iter": 300,
-        "max_features": 0.7,
-        "features": "no_market_mood"
-      },
-      "val_auc": 0.538
-    },
-    {
-      "config": {
-        "kind": "ens",
-        "C": 0.0934,
-        "learning_rate": 0.0381,
+        "C": 0.0277,
+        "learning_rate": 0.1521,
         "max_leaf_nodes": 24,
+        "min_samples_leaf": 100,
+        "l2": 0.329,
+        "max_iter": 200,
+        "max_features": 1.0,
+        "features": "ranks_only"
+      },
+      "val_auc": 0.5462
+    },
+    {
+      "config": {
+        "kind": "hgb",
+        "C": 0.0038,
+        "learning_rate": 0.0929,
+        "max_leaf_nodes": 48,
+        "min_samples_leaf": 200,
+        "l2": 7.118,
+        "max_iter": 200,
+        "max_features": 0.7,
+        "features": "no_strategy_signals"
+      },
+      "val_auc": 0.5435
+    },
+    {
+      "config": {
+        "kind": "ens",
+        "C": 0.8054,
+        "learning_rate": 0.0177,
+        "max_leaf_nodes": 31,
         "min_samples_leaf": 2000,
-        "l2": 0.941,
+        "l2": 1.265,
         "max_iter": 300,
         "max_features": 0.5,
-        "features": "no_market_mood"
+        "features": "price_volume_only"
       },
-      "val_auc": 0.5375
+      "val_auc": 0.538
     }
   ],
   "call_review": {
@@ -1704,18 +1704,18 @@
         "calls": 1358,
         "right": 906,
         "right_pct": 66.7,
-        "avg_7d_return_pct": -1.14,
-        "btc_same_weeks_pct": -8.48,
-        "beat_btc": 517,
+        "avg_7d_return_pct": -1.13,
+        "btc_same_weeks_pct": -8.47,
+        "beat_btc": 518,
         "beat_btc_of": 1358
       },
       "hype:AVOID": {
         "calls": 138,
         "right": 92,
         "right_pct": 66.7,
-        "avg_7d_return_pct": -5.44,
-        "btc_same_weeks_pct": -5.93,
-        "beat_btc": 69,
+        "avg_7d_return_pct": -5.43,
+        "btc_same_weeks_pct": -5.92,
+        "beat_btc": 68,
         "beat_btc_of": 138
       },
       "hype:DON'T CHASE": {
