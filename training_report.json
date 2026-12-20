@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-20T04:21+00:00",
+  "trained_at": "2026-12-20T04:35+00:00",
   "demo_data": false,
   "coins": 656,
   "coin_days": 466377,
@@ -139,13 +139,6 @@
   },
   "buy_and_hold_avg_7d_return_test": -1.09,
   "history": [
-    {
-      "date": "2026-12-18 02:20",
-      "auc": 0.5569,
-      "winner": "champion",
-      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
-      "coin_days": 465937
-    },
     {
       "date": "2026-12-18 02:36",
       "auc": 0.5569,
@@ -1538,6 +1531,13 @@
       "winner": "champion",
       "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
       "coin_days": 466377
+    },
+    {
+      "date": "2026-12-20 04:35",
+      "auc": 0.5575,
+      "winner": "champion",
+      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
+      "coin_days": 466377
     }
   ],
   "leaderboard": [
@@ -1613,73 +1613,61 @@
     },
     {
       "config": {
-        "kind": "logreg",
-        "C": 0.007,
-        "features": "with_ranks"
+        "kind": "hgb",
+        "C": 0.0387,
+        "learning_rate": 0.0413,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 500,
+        "l2": 0.765,
+        "max_iter": 300,
+        "max_features": 0.5,
+        "features": "price_volume_only"
       },
-      "val_auc": 0.5449
+      "val_auc": 0.538
     },
     {
       "config": {
-        "kind": "ens",
-        "C": 0.1008,
-        "learning_rate": 0.0554,
-        "max_leaf_nodes": 24,
-        "min_samples_leaf": 2000,
-        "l2": 4.236,
-        "max_iter": 200,
-        "max_features": 0.5,
+        "kind": "logreg",
+        "C": 0.0033,
+        "features": "price_volume_only"
+      },
+      "val_auc": 0.5376
+    },
+    {
+      "config": {
+        "kind": "logreg",
+        "C": 0.0655,
         "features": "all"
       },
-      "val_auc": 0.5425
+      "val_auc": 0.5371
     },
     {
       "config": {
-        "kind": "hgb",
-        "C": 0.206,
-        "learning_rate": 0.0323,
-        "max_leaf_nodes": 24,
-        "min_samples_leaf": 500,
-        "l2": 3.209,
-        "max_iter": 100,
-        "max_features": 0.7,
-        "features": "no_strategy_signals"
+        "kind": "logreg",
+        "C": 0.0035,
+        "features": "all"
       },
-      "val_auc": 0.5405
-    },
-    {
-      "config": {
-        "kind": "hgb",
-        "C": 0.0548,
-        "learning_rate": 0.1067,
-        "max_leaf_nodes": 7,
-        "min_samples_leaf": 100,
-        "l2": 5.522,
-        "max_iter": 300,
-        "max_features": 1.0,
-        "features": "no_market_mood"
-      },
-      "val_auc": 0.5367
+      "val_auc": 0.5366
     }
   ],
   "call_review": {
     "reviewed": 2447,
     "waiting_for_7_days": 532,
-    "overall_right_pct": 62.6,
+    "overall_right_pct": 62.5,
     "by_call": {
       "analyze:PRACTICE BUY": {
         "calls": 85,
         "right": 32,
         "right_pct": 37.6,
         "avg_7d_return_pct": -3.35,
-        "btc_same_weeks_pct": -8.81,
+        "btc_same_weeks_pct": -8.8,
         "beat_btc": 62,
         "beat_btc_of": 85
       },
       "analyze:PRACTICE SELL": {
         "calls": 610,
-        "right": 367,
-        "right_pct": 60.2,
+        "right": 366,
+        "right_pct": 60.0,
         "avg_7d_return_pct": 0.6,
         "btc_same_weeks_pct": -8.8,
         "beat_btc": 221,
@@ -1696,18 +1684,18 @@
       },
       "analyze:STRONG SELL": {
         "calls": 1556,
-        "right": 994,
+        "right": 995,
         "right_pct": 63.9,
         "avg_7d_return_pct": -0.77,
         "btc_same_weeks_pct": -7.73,
-        "beat_btc": 579,
+        "beat_btc": 580,
         "beat_btc_of": 1556
       },
       "hype:AVOID": {
         "calls": 156,
-        "right": 102,
-        "right_pct": 65.4,
-        "avg_7d_return_pct": -4.97,
+        "right": 101,
+        "right_pct": 64.7,
+        "avg_7d_return_pct": -4.96,
         "btc_same_weeks_pct": -5.57,
         "beat_btc": 76,
         "beat_btc_of": 156
