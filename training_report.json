@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-26T01:36+00:00",
+  "trained_at": "2026-12-26T01:49+00:00",
   "demo_data": false,
   "coins": 657,
   "coin_days": 467730,
@@ -139,13 +139,6 @@
   },
   "buy_and_hold_avg_7d_return_test": -0.79,
   "history": [
-    {
-      "date": "2026-12-23 23:35",
-      "auc": 0.5579,
-      "winner": "champion",
-      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
-      "coin_days": 467295
-    },
     {
       "date": "2026-12-23 23:50",
       "auc": 0.5579,
@@ -1538,6 +1531,13 @@
       "winner": "champion",
       "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
       "coin_days": 467730
+    },
+    {
+      "date": "2026-12-26 01:49",
+      "auc": 0.5584,
+      "winner": "champion",
+      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
+      "coin_days": 467730
     }
   ],
   "leaderboard": [
@@ -1599,20 +1599,6 @@
     },
     {
       "config": {
-        "kind": "hgb",
-        "C": 0.619,
-        "learning_rate": 0.0547,
-        "max_leaf_nodes": 31,
-        "min_samples_leaf": 1000,
-        "l2": 0.514,
-        "max_iter": 200,
-        "max_features": 1.0,
-        "features": "with_ranks"
-      },
-      "val_auc": 0.549
-    },
-    {
-      "config": {
         "kind": "ens",
         "learning_rate": 0.05,
         "max_leaf_nodes": 15,
@@ -1628,49 +1614,57 @@
     {
       "config": {
         "kind": "hgb",
-        "C": 0.0149,
-        "learning_rate": 0.0293,
-        "max_leaf_nodes": 31,
-        "min_samples_leaf": 1000,
-        "l2": 4.028,
+        "C": 0.0551,
+        "learning_rate": 0.0729,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 500,
+        "l2": 0.27,
+        "max_iter": 100,
+        "max_features": 1.0,
+        "features": "all"
+      },
+      "val_auc": 0.542
+    },
+    {
+      "config": {
+        "kind": "ens",
+        "C": 0.2801,
+        "learning_rate": 0.053,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 500,
+        "l2": 2.356,
+        "max_iter": 200,
+        "max_features": 0.7,
+        "features": "no_strategy_signals"
+      },
+      "val_auc": 0.5415
+    },
+    {
+      "config": {
+        "kind": "ens",
+        "C": 0.0295,
+        "learning_rate": 0.0263,
+        "max_leaf_nodes": 48,
+        "min_samples_leaf": 200,
+        "l2": 1.408,
         "max_iter": 100,
         "max_features": 1.0,
         "features": "no_strategy_signals"
       },
-      "val_auc": 0.5398
+      "val_auc": 0.5396
     },
     {
       "config": {
-        "kind": "ens",
-        "C": 0.6608,
-        "learning_rate": 0.0164,
-        "max_leaf_nodes": 24,
-        "min_samples_leaf": 1000,
-        "l2": 0.269,
-        "max_iter": 100,
-        "max_features": 0.7,
-        "features": "no_market_mood"
+        "kind": "logreg",
+        "C": 1.9144,
+        "features": "price_volume_only"
       },
-      "val_auc": 0.537
-    },
-    {
-      "config": {
-        "kind": "ens",
-        "C": 0.0639,
-        "learning_rate": 0.1096,
-        "max_leaf_nodes": 15,
-        "min_samples_leaf": 100,
-        "l2": 0.192,
-        "max_iter": 500,
-        "max_features": 0.5,
-        "features": "no_market_mood"
-      },
-      "val_auc": 0.5361
+      "val_auc": 0.5384
     }
   ],
   "call_review": {
-    "reviewed": 2856,
-    "waiting_for_7_days": 344,
+    "reviewed": 2854,
+    "waiting_for_7_days": 345,
     "overall_right_pct": 60.1,
     "by_call": {
       "analyze:PRACTICE BUY": {
@@ -1683,13 +1677,13 @@
         "beat_btc_of": 94
       },
       "analyze:PRACTICE SELL": {
-        "calls": 720,
-        "right": 417,
+        "calls": 718,
+        "right": 416,
         "right_pct": 57.9,
-        "avg_7d_return_pct": 0.95,
-        "btc_same_weeks_pct": -6.18,
+        "avg_7d_return_pct": 0.93,
+        "btc_same_weeks_pct": -6.17,
         "beat_btc": 307,
-        "beat_btc_of": 720
+        "beat_btc_of": 718
       },
       "analyze:STRONG BUY": {
         "calls": 1,
