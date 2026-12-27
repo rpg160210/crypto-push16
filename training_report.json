@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-27T02:50+00:00",
+  "trained_at": "2026-12-27T03:06+00:00",
   "demo_data": false,
   "coins": 657,
   "coin_days": 468073,
@@ -139,13 +139,6 @@
   },
   "buy_and_hold_avg_7d_return_test": -0.73,
   "history": [
-    {
-      "date": "2026-12-25 00:51",
-      "auc": 0.5582,
-      "winner": "champion",
-      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
-      "coin_days": 467511
-    },
     {
       "date": "2026-12-25 01:05",
       "auc": 0.5582,
@@ -1538,6 +1531,13 @@
       "winner": "champion",
       "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
       "coin_days": 468073
+    },
+    {
+      "date": "2026-12-27 03:06",
+      "auc": 0.5593,
+      "winner": "champion",
+      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
+      "coin_days": 468073
     }
   ],
   "leaderboard": [
@@ -1613,36 +1613,22 @@
     },
     {
       "config": {
-        "kind": "hgb",
-        "C": 0.0047,
-        "learning_rate": 0.0164,
-        "max_leaf_nodes": 15,
-        "min_samples_leaf": 200,
-        "l2": 0.392,
-        "max_iter": 500,
-        "max_features": 0.5,
-        "features": "all"
-      },
-      "val_auc": 0.5443
-    },
-    {
-      "config": {
         "kind": "ens",
-        "C": 0.7442,
-        "learning_rate": 0.1202,
-        "max_leaf_nodes": 15,
-        "min_samples_leaf": 500,
-        "l2": 3.082,
-        "max_iter": 200,
+        "C": 0.0151,
+        "learning_rate": 0.0442,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 1000,
+        "l2": 2.641,
+        "max_iter": 500,
         "max_features": 0.7,
-        "features": "all"
+        "features": "price_volume_only"
       },
-      "val_auc": 0.543
+      "val_auc": 0.5376
     },
     {
       "config": {
         "kind": "logreg",
-        "C": 0.2424,
+        "C": 0.2161,
         "features": "all"
       },
       "val_auc": 0.5368
@@ -1650,7 +1636,15 @@
     {
       "config": {
         "kind": "logreg",
-        "C": 0.0059,
+        "C": 1.644,
+        "features": "no_strategy_signals"
+      },
+      "val_auc": 0.5366
+    },
+    {
+      "config": {
+        "kind": "logreg",
+        "C": 0.9363,
         "features": "no_market_mood"
       },
       "val_auc": 0.5362
