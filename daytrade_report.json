@@ -1,32 +1,32 @@
 {
-  "trained_at": "2026-12-30 09:31",
+  "trained_at": "2026-12-31 09:37",
   "demo_data": false,
-  "coins": 149,
-  "simulated_trades": 428218,
-  "own_paper_trades_used": 147,
+  "coins": 150,
+  "simulated_trades": 433622,
+  "own_paper_trades_used": 154,
   "hold_hours": 12,
   "cost_per_trade_pct": 0.25,
   "exam": {
-    "auc": 0.5422,
+    "auc": 0.5323,
     "winner": "champion",
     "model": "logistic C=0.2973 [price_volume_only]",
     "signals": {
-      "threshold": 0.3981,
-      "trades": 15838,
-      "win_rate": 46.7,
-      "avg_net_pct": 0.057
+      "threshold": 0.532,
+      "trades": 246,
+      "win_rate": 42.7,
+      "avg_net_pct": 0.081
     },
-    "take_every_trade_avg_net_pct": -0.173,
+    "take_every_trade_avg_net_pct": -0.194,
     "market_filter": {
-      "enabled": false,
-      "why": "exam trades in BTC uptrends only: +0.008%/trade vs all: +0.057%"
+      "enabled": true,
+      "why": "exam trades in BTC uptrends only: +0.081%/trade vs all: +nan%"
     }
   },
   "own_trades_last_30d": {
-    "trades": 17,
-    "win_rate": 23.5,
-    "avg_net_pct": -1.44,
-    "account_pct": -5.75,
+    "trades": 20,
+    "win_rate": 30.0,
+    "avg_net_pct": -0.65,
+    "account_pct": -3.97,
     "days": 30
   },
   "inputs": [
@@ -410,22 +410,24 @@
       "edge": true,
       "avg_net_pct": 0.057,
       "journal_trades": 147
+    },
+    {
+      "date": "2026-12-31 09:37",
+      "auc": 0.5323,
+      "winner": "champion",
+      "edge": true,
+      "avg_net_pct": 0.081,
+      "journal_trades": 154
     }
   ],
   "leaderboard": [
     {
       "config": {
-        "kind": "ens",
-        "C": 0.2152,
-        "learning_rate": 0.0433,
-        "max_leaf_nodes": 48,
-        "min_samples_leaf": 2000,
-        "l2": 0.135,
-        "max_iter": 300,
-        "max_features": 0.7,
-        "features": "all"
+        "kind": "logreg",
+        "C": 0.0074,
+        "features": "price_volume_only"
       },
-      "val_auc": 0.5244
+      "val_auc": 0.5312
     },
     {
       "config": {
@@ -433,7 +435,7 @@
         "C": 0.0297,
         "features": "no_market_mood"
       },
-      "val_auc": 0.5127
+      "val_auc": 0.5205
     },
     {
       "config": {
@@ -447,63 +449,43 @@
         "max_features": 0.5,
         "features": "no_market_mood"
       },
-      "val_auc": 0.5116
+      "val_auc": 0.5088
     },
     {
       "config": {
         "kind": "ens",
-        "C": 0.0606,
-        "learning_rate": 0.0165,
-        "max_leaf_nodes": 7,
-        "min_samples_leaf": 200,
-        "l2": 0.226,
-        "max_iter": 100,
-        "max_features": 1.0,
-        "features": "with_ranks"
-      },
-      "val_auc": 0.5108
-    },
-    {
-      "config": {
-        "kind": "hgb",
-        "C": 0.0059,
-        "learning_rate": 0.0778,
-        "max_leaf_nodes": 24,
-        "min_samples_leaf": 500,
-        "l2": 5.646,
-        "max_iter": 100,
-        "max_features": 0.5,
-        "features": "no_market_mood"
-      },
-      "val_auc": 0.5059
-    },
-    {
-      "config": {
-        "kind": "hgb",
-        "C": 0.2461,
-        "learning_rate": 0.0431,
-        "max_leaf_nodes": 15,
+        "C": 0.0073,
+        "learning_rate": 0.0537,
+        "max_leaf_nodes": 31,
         "min_samples_leaf": 1000,
-        "l2": 1.455,
-        "max_iter": 300,
-        "max_features": 0.5,
+        "l2": 3.887,
+        "max_iter": 200,
+        "max_features": 1.0,
         "features": "no_market_mood"
       },
-      "val_auc": 0.5043
+      "val_auc": 0.5048
+    },
+    {
+      "config": {
+        "kind": "logreg",
+        "C": 1.8911,
+        "features": "all"
+      },
+      "val_auc": 0.5017
     },
     {
       "config": {
         "kind": "ens",
-        "C": 0.0753,
-        "learning_rate": 0.04,
+        "C": 0.2152,
+        "learning_rate": 0.0433,
         "max_leaf_nodes": 48,
-        "min_samples_leaf": 500,
-        "l2": 0.474,
-        "max_iter": 500,
-        "max_features": 1.0,
-        "features": "no_market_mood"
+        "min_samples_leaf": 2000,
+        "l2": 0.135,
+        "max_iter": 300,
+        "max_features": 0.7,
+        "features": "all"
       },
-      "val_auc": 0.5038
+      "val_auc": 0.5015
     }
   ]
 }
