@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-31T00:52+00:00",
+  "trained_at": "2026-12-31T01:05+00:00",
   "demo_data": false,
   "coins": 661,
   "coin_days": 469064,
@@ -139,13 +139,6 @@
   },
   "buy_and_hold_avg_7d_return_test": -0.72,
   "history": [
-    {
-      "date": "2026-12-28 22:20",
-      "auc": 0.5597,
-      "winner": "champion",
-      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
-      "coin_days": 468386
-    },
     {
       "date": "2026-12-28 22:36",
       "auc": 0.5597,
@@ -1538,6 +1531,13 @@
       "winner": "champion",
       "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
       "coin_days": 469064
+    },
+    {
+      "date": "2026-12-31 01:05",
+      "auc": 0.5587,
+      "winner": "champion",
+      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
+      "coin_days": 469064
     }
   ],
   "leaderboard": [
@@ -1615,45 +1615,39 @@
       "config": {
         "kind": "ens",
         "C": 0.012,
-        "learning_rate": 0.0202,
+        "learning_rate": 0.0351,
         "max_leaf_nodes": 15,
         "min_samples_leaf": 1000,
-        "l2": 0.151,
-        "max_iter": 100,
+        "l2": 0.498,
+        "max_iter": 300,
         "max_features": 1.0,
         "features": "no_strategy_signals"
       },
-      "val_auc": 0.5358
+      "val_auc": 0.5404
     },
     {
       "config": {
         "kind": "logreg",
-        "C": 0.0085,
-        "features": "price_volume_only"
+        "C": 0.4136,
+        "features": "all"
       },
-      "val_auc": 0.5355
+      "val_auc": 0.5337
     },
     {
       "config": {
         "kind": "logreg",
-        "C": 0.8219,
-        "features": "no_market_mood"
+        "C": 0.0883,
+        "features": "no_strategy_signals"
       },
-      "val_auc": 0.533
+      "val_auc": 0.5335
     },
     {
       "config": {
-        "kind": "hgb",
-        "C": 0.235,
-        "learning_rate": 0.0313,
-        "max_leaf_nodes": 15,
-        "min_samples_leaf": 500,
-        "l2": 2.105,
-        "max_iter": 300,
-        "max_features": 0.5,
-        "features": "price_volume_only"
+        "kind": "logreg",
+        "C": 0.4386,
+        "features": "no_strategy_signals"
       },
-      "val_auc": 0.5329
+      "val_auc": 0.5335
     }
   ],
   "call_review": {
