@@ -1,5 +1,5 @@
 {
-  "trained_at": "2027-01-01T04:20+00:00",
+  "trained_at": "2027-01-01T04:35+00:00",
   "demo_data": false,
   "coins": 662,
   "coin_days": 469565,
@@ -139,13 +139,6 @@
   },
   "buy_and_hold_avg_7d_return_test": -0.82,
   "history": [
-    {
-      "date": "2026-12-30 01:50",
-      "auc": 0.5592,
-      "winner": "champion",
-      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
-      "coin_days": 468602
-    },
     {
       "date": "2026-12-30 02:05",
       "auc": 0.5592,
@@ -1538,6 +1531,13 @@
       "winner": "champion",
       "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
       "coin_days": 469565
+    },
+    {
+      "date": "2027-01-01 04:35",
+      "auc": 0.5593,
+      "winner": "champion",
+      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
+      "coin_days": 469565
     }
   ],
   "leaderboard": [
@@ -1613,38 +1613,50 @@
     },
     {
       "config": {
-        "kind": "logreg",
-        "C": 2.1291,
-        "features": "ranks_only"
+        "kind": "hgb",
+        "C": 0.0097,
+        "learning_rate": 0.0345,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 500,
+        "l2": 0.435,
+        "max_iter": 100,
+        "max_features": 0.7,
+        "features": "no_strategy_signals"
       },
-      "val_auc": 0.5396
-    },
-    {
-      "config": {
-        "kind": "logreg",
-        "C": 0.0069,
-        "features": "ranks_only"
-      },
-      "val_auc": 0.5395
+      "val_auc": 0.5402
     },
     {
       "config": {
         "kind": "ens",
-        "C": 0.0089,
-        "learning_rate": 0.0783,
+        "C": 0.1021,
+        "learning_rate": 0.0451,
         "max_leaf_nodes": 7,
-        "min_samples_leaf": 500,
-        "l2": 4.118,
-        "max_iter": 500,
-        "max_features": 1.0,
+        "min_samples_leaf": 1000,
+        "l2": 0.113,
+        "max_iter": 100,
+        "max_features": 0.7,
         "features": "all"
       },
-      "val_auc": 0.5386
+      "val_auc": 0.5367
+    },
+    {
+      "config": {
+        "kind": "ens",
+        "C": 0.1158,
+        "learning_rate": 0.0214,
+        "max_leaf_nodes": 48,
+        "min_samples_leaf": 1000,
+        "l2": 7.202,
+        "max_iter": 200,
+        "max_features": 0.7,
+        "features": "no_market_mood"
+      },
+      "val_auc": 0.5349
     },
     {
       "config": {
         "kind": "logreg",
-        "C": 2.3931,
+        "C": 1.5464,
         "features": "no_strategy_signals"
       },
       "val_auc": 0.5334
