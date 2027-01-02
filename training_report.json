@@ -1,5 +1,5 @@
 {
-  "trained_at": "2027-01-02T09:49+00:00",
+  "trained_at": "2027-01-02T10:04+00:00",
   "demo_data": false,
   "coins": 662,
   "coin_days": 469562,
@@ -139,13 +139,6 @@
   },
   "buy_and_hold_avg_7d_return_test": -0.83,
   "history": [
-    {
-      "date": "2026-12-31 07:20",
-      "auc": 0.5588,
-      "winner": "champion",
-      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
-      "coin_days": 469274
-    },
     {
       "date": "2026-12-31 07:36",
       "auc": 0.5588,
@@ -1538,6 +1531,13 @@
       "winner": "champion",
       "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
       "coin_days": 469562
+    },
+    {
+      "date": "2027-01-02 10:04",
+      "auc": 0.5593,
+      "winner": "champion",
+      "model": "trees+linear ensemble lr=0.0301 leaves=7 min_leaf=1000 C=0.0211 [ranks_only]",
+      "coin_days": 469562
     }
   ],
   "leaderboard": [
@@ -1586,16 +1586,16 @@
     {
       "config": {
         "kind": "ens",
-        "C": 0.0512,
-        "learning_rate": 0.1159,
+        "C": 0.0244,
+        "learning_rate": 0.0329,
         "max_leaf_nodes": 31,
-        "min_samples_leaf": 2000,
-        "l2": 1.143,
-        "max_iter": 500,
+        "min_samples_leaf": 200,
+        "l2": 2.865,
+        "max_iter": 200,
         "max_features": 0.7,
         "features": "with_ranks"
       },
-      "val_auc": 0.5465
+      "val_auc": 0.5466
     },
     {
       "config": {
@@ -1628,7 +1628,7 @@
     {
       "config": {
         "kind": "logreg",
-        "C": 0.1462,
+        "C": 0.0191,
         "features": "ranks_only"
       },
       "val_auc": 0.5396
@@ -1636,16 +1636,22 @@
     {
       "config": {
         "kind": "logreg",
-        "C": 0.2247,
+        "C": 0.0044,
         "features": "price_volume_only"
       },
-      "val_auc": 0.5348
+      "val_auc": 0.5338
     },
     {
       "config": {
-        "kind": "logreg",
-        "C": 0.165,
-        "features": "no_strategy_signals"
+        "kind": "ens",
+        "C": 0.0157,
+        "learning_rate": 0.1262,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 2000,
+        "l2": 0.885,
+        "max_iter": 100,
+        "max_features": 0.5,
+        "features": "price_volume_only"
       },
       "val_auc": 0.5334
     }
@@ -1687,7 +1693,7 @@
         "right": 1183,
         "right_pct": 61.1,
         "avg_7d_return_pct": -0.37,
-        "btc_same_weeks_pct": -5.43,
+        "btc_same_weeks_pct": -5.44,
         "beat_btc": 840,
         "beat_btc_of": 1936
       },
